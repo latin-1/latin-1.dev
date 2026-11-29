@@ -362,22 +362,22 @@
         }
       }
     },
-    "@biomejs/biome@npm:2.6.9": {
-      "checksum": "80e9bda48692f22cf9215a441d3abe34a219cd04c83d49f675c2d468ed5342502951ec192fd3e3881f6baefdf32251c6a0ce51d3d989c39fbb7f5b1441c953a0",
+    "@biomejs/biome@npm:2.6.8": {
+      "checksum": "d5111b7a4cb41fa8596afe71d3201385120ce348bc0f6dfca32196a0b0334ad2cf6c63560d35e20f456952509c2881b3e55e932f1c715b725875499545f30d30",
       "resolution": {
-        "resolution": "@biomejs/biome@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/biome@npm:2.6.8",
+        "version": "2.6.8",
         "dependencies": {
-          "@biomejs/cli-android-arm64": "2.6.9",
-          "@biomejs/cli-android-x64": "2.6.9",
-          "@biomejs/cli-darwin-arm64": "2.6.9",
-          "@biomejs/cli-darwin-x64": "2.6.9",
-          "@biomejs/cli-linux-arm64": "2.6.9",
-          "@biomejs/cli-linux-arm64-musl": "2.6.9",
-          "@biomejs/cli-linux-x64": "2.6.9",
-          "@biomejs/cli-linux-x64-musl": "2.6.9",
-          "@biomejs/cli-win32-arm64": "2.6.9",
-          "@biomejs/cli-win32-x64": "2.6.9"
+          "@biomejs/cli-android-arm64": "2.6.8",
+          "@biomejs/cli-android-x64": "2.6.8",
+          "@biomejs/cli-darwin-arm64": "2.6.8",
+          "@biomejs/cli-darwin-x64": "2.6.8",
+          "@biomejs/cli-linux-arm64": "2.6.8",
+          "@biomejs/cli-linux-arm64-musl": "2.6.8",
+          "@biomejs/cli-linux-x64": "2.6.8",
+          "@biomejs/cli-linux-x64-musl": "2.6.8",
+          "@biomejs/cli-win32-arm64": "2.6.8",
+          "@biomejs/cli-win32-x64": "2.6.8"
         },
         "optionalDependencies": [
           "@biomejs/cli-android-arm64",
@@ -393,11 +393,11 @@
         ]
       }
     },
-    "@biomejs/cli-android-arm64@npm:2.6.9": {
+    "@biomejs/cli-android-arm64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-android-arm64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-android-arm64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "arm64"
@@ -408,11 +408,11 @@
         }
       }
     },
-    "@biomejs/cli-android-x64@npm:2.6.9": {
+    "@biomejs/cli-android-x64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-android-x64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-android-x64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "x64"
@@ -423,11 +423,11 @@
         }
       }
     },
-    "@biomejs/cli-darwin-arm64@npm:2.6.9": {
+    "@biomejs/cli-darwin-arm64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-darwin-arm64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-darwin-arm64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "arm64"
@@ -438,11 +438,11 @@
         }
       }
     },
-    "@biomejs/cli-darwin-x64@npm:2.6.9": {
+    "@biomejs/cli-darwin-x64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-darwin-x64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-darwin-x64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "x64"
@@ -453,11 +453,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-arm64@npm:2.6.9": {
+    "@biomejs/cli-linux-arm64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-arm64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-linux-arm64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "arm64"
@@ -471,11 +471,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-arm64-musl@npm:2.6.9": {
+    "@biomejs/cli-linux-arm64-musl@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-arm64-musl@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-linux-arm64-musl@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "arm64"
@@ -489,11 +489,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-x64@npm:2.6.9": {
+    "@biomejs/cli-linux-x64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-x64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-linux-x64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "x64"
@@ -507,11 +507,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-x64-musl@npm:2.6.9": {
+    "@biomejs/cli-linux-x64-musl@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-x64-musl@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-linux-x64-musl@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "x64"
@@ -525,11 +525,11 @@
         }
       }
     },
-    "@biomejs/cli-win32-arm64@npm:2.6.9": {
+    "@biomejs/cli-win32-arm64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-win32-arm64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-win32-arm64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "arm64"
@@ -540,11 +540,11 @@
         }
       }
     },
-    "@biomejs/cli-win32-x64@npm:2.6.9": {
+    "@biomejs/cli-win32-x64@npm:2.6.8": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-win32-x64@npm:2.6.9",
-        "version": "2.6.9",
+        "resolution": "@biomejs/cli-win32-x64@npm:2.6.8",
+        "version": "2.6.8",
         "requirements": {
           "cpu": [
             "x64"
@@ -3437,7 +3437,7 @@
         "dependencies": {
           "@astrojs/sitemap": "3.7.6",
           "@astrojs/ts-content-mapper": "0.2.0",
-          "@biomejs/biome": "2.6.9",
+          "@biomejs/biome": "2.6.8",
           "@tabler/icons-astro": "3.53.0",
           "@tailwindcss/vite": "4.3.5",
           "astro": "7.4.13",
