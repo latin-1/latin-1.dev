@@ -362,22 +362,22 @@
         }
       }
     },
-    "@biomejs/biome@npm:2.6.8": {
-      "checksum": "d5111b7a4cb41fa8596afe71d3201385120ce348bc0f6dfca32196a0b0334ad2cf6c63560d35e20f456952509c2881b3e55e932f1c715b725875499545f30d30",
+    "@biomejs/biome@npm:2.6.9": {
+      "checksum": "80e9bda48692f22cf9215a441d3abe34a219cd04c83d49f675c2d468ed5342502951ec192fd3e3881f6baefdf32251c6a0ce51d3d989c39fbb7f5b1441c953a0",
       "resolution": {
-        "resolution": "@biomejs/biome@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/biome@npm:2.6.9",
+        "version": "2.6.9",
         "dependencies": {
-          "@biomejs/cli-android-arm64": "2.6.8",
-          "@biomejs/cli-android-x64": "2.6.8",
-          "@biomejs/cli-darwin-arm64": "2.6.8",
-          "@biomejs/cli-darwin-x64": "2.6.8",
-          "@biomejs/cli-linux-arm64": "2.6.8",
-          "@biomejs/cli-linux-arm64-musl": "2.6.8",
-          "@biomejs/cli-linux-x64": "2.6.8",
-          "@biomejs/cli-linux-x64-musl": "2.6.8",
-          "@biomejs/cli-win32-arm64": "2.6.8",
-          "@biomejs/cli-win32-x64": "2.6.8"
+          "@biomejs/cli-android-arm64": "2.6.9",
+          "@biomejs/cli-android-x64": "2.6.9",
+          "@biomejs/cli-darwin-arm64": "2.6.9",
+          "@biomejs/cli-darwin-x64": "2.6.9",
+          "@biomejs/cli-linux-arm64": "2.6.9",
+          "@biomejs/cli-linux-arm64-musl": "2.6.9",
+          "@biomejs/cli-linux-x64": "2.6.9",
+          "@biomejs/cli-linux-x64-musl": "2.6.9",
+          "@biomejs/cli-win32-arm64": "2.6.9",
+          "@biomejs/cli-win32-x64": "2.6.9"
         },
         "optionalDependencies": [
           "@biomejs/cli-android-arm64",
@@ -393,11 +393,11 @@
         ]
       }
     },
-    "@biomejs/cli-android-arm64@npm:2.6.8": {
+    "@biomejs/cli-android-arm64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-android-arm64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-android-arm64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "arm64"
@@ -408,11 +408,11 @@
         }
       }
     },
-    "@biomejs/cli-android-x64@npm:2.6.8": {
+    "@biomejs/cli-android-x64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-android-x64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-android-x64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "x64"
@@ -423,11 +423,11 @@
         }
       }
     },
-    "@biomejs/cli-darwin-arm64@npm:2.6.8": {
+    "@biomejs/cli-darwin-arm64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-darwin-arm64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-darwin-arm64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "arm64"
@@ -438,11 +438,11 @@
         }
       }
     },
-    "@biomejs/cli-darwin-x64@npm:2.6.8": {
+    "@biomejs/cli-darwin-x64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-darwin-x64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-darwin-x64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "x64"
@@ -453,11 +453,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-arm64@npm:2.6.8": {
+    "@biomejs/cli-linux-arm64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-arm64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-linux-arm64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "arm64"
@@ -471,11 +471,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-arm64-musl@npm:2.6.8": {
+    "@biomejs/cli-linux-arm64-musl@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-arm64-musl@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-linux-arm64-musl@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "arm64"
@@ -489,11 +489,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-x64@npm:2.6.8": {
+    "@biomejs/cli-linux-x64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-x64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-linux-x64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "x64"
@@ -507,11 +507,11 @@
         }
       }
     },
-    "@biomejs/cli-linux-x64-musl@npm:2.6.8": {
+    "@biomejs/cli-linux-x64-musl@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-linux-x64-musl@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-linux-x64-musl@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "x64"
@@ -525,11 +525,11 @@
         }
       }
     },
-    "@biomejs/cli-win32-arm64@npm:2.6.8": {
+    "@biomejs/cli-win32-arm64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-win32-arm64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-win32-arm64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "arm64"
@@ -540,11 +540,11 @@
         }
       }
     },
-    "@biomejs/cli-win32-x64@npm:2.6.8": {
+    "@biomejs/cli-win32-x64@npm:2.6.9": {
       "checksum": null,
       "resolution": {
-        "resolution": "@biomejs/cli-win32-x64@npm:2.6.8",
-        "version": "2.6.8",
+        "resolution": "@biomejs/cli-win32-x64@npm:2.6.9",
+        "version": "2.6.9",
         "requirements": {
           "cpu": [
             "x64"
@@ -2079,20 +2079,20 @@
         "version": "10.1.0"
       }
     },
-    "@tabler/icons@npm:3.52.0": {
-      "checksum": "2cd9133cc335838138f45945e0895b7ad8202f1cb9253da406d9c0fca1e50b6ddb85f24d67f09bf797f75e7d3131a2abf3a590a505b1442be8bd1378ff5c511c",
+    "@tabler/icons@npm:3.53.0": {
+      "checksum": "ad29e63da67c19a2bc7e2b0653aefbd94fb9aff282dd9eac3641d0e635c53683c9c8da877959889da8ac87ffd1de10e2ae0ba938041bca3bbeb7f9fbab6fda22",
       "resolution": {
-        "resolution": "@tabler/icons@npm:3.52.0",
-        "version": "3.52.0"
+        "resolution": "@tabler/icons@npm:3.53.0",
+        "version": "3.53.0"
       }
     },
-    "@tabler/icons-astro@npm:3.52.0": {
-      "checksum": "0ed3169008562954fd8cec73786b938540fc11e50287532dcc6028e38cd1ea6f3aee72c7d1329d166606fe6d561b8ee9212d5909ea4ae6052a8dfffb07872563",
+    "@tabler/icons-astro@npm:3.53.0": {
+      "checksum": "bb1187aa3ad242383b8dced0557f1e493faa85ef31089f7809e88dc7e169695a2fa2bfefad15cd5da2fe487dd0a9a24a915a5eb03c2ad374ba286144b3767894",
       "resolution": {
-        "resolution": "@tabler/icons-astro@npm:3.52.0",
-        "version": "3.52.0",
+        "resolution": "@tabler/icons-astro@npm:3.53.0",
+        "version": "3.53.0",
         "dependencies": {
-          "@tabler/icons": "3.52.0"
+          "@tabler/icons": "3.53.0"
         },
         "peerDependencies": {
           "astro": ">=4.0.0"
@@ -3437,15 +3437,15 @@
         "dependencies": {
           "@astrojs/sitemap": "3.7.6",
           "@astrojs/ts-content-mapper": "0.2.0",
-          "@biomejs/biome": "2.6.8",
-          "@tabler/icons-astro": "3.52.0",
+          "@biomejs/biome": "2.6.9",
+          "@tabler/icons-astro": "3.53.0",
           "@tailwindcss/vite": "4.3.5",
           "astro": "7.4.13",
           "cn": "0.5.2",
           "tailwindcss": "4.3.5",
           "ts-dedent": "2.3.0",
           "typescript": "7.1.0-beta",
-          "vite": "8.3.8"
+          "vite": "8.4.0"
         }
       }
     },
@@ -3803,6 +3803,22 @@
         "version": "3.3.20"
       }
     },
+    "napi-windows-process-start-time@npm:^0.1.0": {
+      "checksum": null,
+      "resolution": {
+        "resolution": "napi-windows-process-start-time@npm:0.1.0",
+        "version": "0.1.0",
+        "requirements": {
+          "cpu": [
+            "x64",
+            "arm64"
+          ],
+          "os": [
+            "win32"
+          ]
+        }
+      }
+    },
     "neotraverse@npm:^1.0.2": {
       "checksum": "50b365eee13412516366f98206d9d6447ed4fd163d2613bb8399782550747835028312f8d70c2dfc7517de7b4777c68f4e8ba9c6712264ce98713f805cc22b63",
       "resolution": {
@@ -3970,15 +3986,15 @@
         "version": "4.0.7"
       }
     },
-    "postcss@npm:^8.5.32": {
-      "checksum": "4197579176523d602af667ca8b94e94f29de5367ac3158b4e76f6fef95b67eb2ccc859bdb9b9defa1bf1c79532723f561a57e37b31f363acb3cbb450d56454fe",
+    "postcss@npm:^8.5.33": {
+      "checksum": "7c271739ff59eb774dd3e6578de8c296f325c5a8b8a13a663c569a023cb27c67b6794ee90d47c4540317a9003a52f506c075cf43d34e7661674b9ac997c00b1e",
       "resolution": {
-        "resolution": "postcss@npm:8.5.32",
-        "version": "8.5.32",
+        "resolution": "postcss@npm:8.5.34",
+        "version": "8.5.34",
         "dependencies": {
           "nanoid": "^3.3.20",
           "picocolors": "^1.1.1",
-          "source-map-js": "^1.2.2"
+          "source-map-js": "^1.2.4"
         }
       }
     },
@@ -4070,7 +4086,7 @@
         }
       }
     },
-    "rolldown@npm:~1.2.16, rolldown@npm:~1.2.18": {
+    "rolldown@npm:~1.2.16": {
       "checksum": "3b8c9e22ebd2db6449c38f380636ffcb753a1a77bac0d5b8c263eb56fbe2e54158b110ae3830d71c71ed1247e7ae438ebacab8c03aa02f17f79f3e4893c88e41",
       "resolution": {
         "resolution": "rolldown@npm:1.2.18",
@@ -4322,11 +4338,11 @@
         "version": "1.9.1"
       }
     },
-    "source-map-js@npm:^1.0.1, source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2": {
-      "checksum": "87e03b74effc8118d1c868a558e119a0ff2c5f5b6ec4e682378cebbfece8aff28167a8509cddbf413d6ce9bf50d6ed179e2870cbd963955a9b383087d1fc8e5e",
+    "source-map-js@npm:^1.0.1, source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.4": {
+      "checksum": "5c99a428651f7891389053a1b7f0e8f86967f1833119436372435f482044eb7035afc71f57b419d40cbd22a62733aca3b13ef91cebe6479fe584b120ef7b5ad6",
       "resolution": {
-        "resolution": "source-map-js@npm:1.2.2",
-        "version": "1.2.2"
+        "resolution": "source-map-js@npm:1.2.4",
+        "version": "1.2.4"
       }
     },
     "space-separated-tokens@npm:^2.0.0": {
@@ -4776,17 +4792,18 @@
         }
       }
     },
-    "vite@npm:8.3.8, vite@npm:^8.3.8": {
-      "checksum": "30f8345ace82a2d841829bbfe0b28d01a0c2e73dea473f09397459767a085e43b6a858cd841861d24bb1fe4f736dab59aa40fbc9c8c76aa784a030d9a38e08b5",
+    "vite@npm:8.4.0, vite@npm:^8.3.8": {
+      "checksum": "3bc5580d3b389a545a3962a2634a231acf74ed594546f23ebe67afdfb72e36e8ffb4500aa98b957b738da84886f746ded519e85cc7446de09b59a7be9b57913a",
       "resolution": {
-        "resolution": "vite@npm:8.3.8",
-        "version": "8.3.8",
+        "resolution": "vite@npm:8.4.0",
+        "version": "8.4.0",
         "dependencies": {
           "fsevents": "~2.3.3",
           "lightningcss": "^1.33.0",
+          "napi-windows-process-start-time": "^0.1.0",
           "picomatch": "^4.0.7",
-          "postcss": "^8.5.32",
-          "rolldown": "~1.2.18",
+          "postcss": "^8.5.33",
+          "rolldown": "~1.3.2",
           "tinyglobby": "^0.2.17"
         },
         "peerDependencies": {
@@ -4804,7 +4821,8 @@
           "yaml": "^2.4.2"
         },
         "optionalDependencies": [
-          "fsevents"
+          "fsevents",
+          "napi-windows-process-start-time"
         ],
         "optionalPeerDependencies": [
           "@types/node",
