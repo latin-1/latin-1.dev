@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "astro build",
-    "check": "biome check --error-on-warnings",
+    "check": "astro sync && biome check --error-on-warnings",
     "dev": "astro dev",
     "typecheck": "astro sync && tsc --runExternalCode"
   },
