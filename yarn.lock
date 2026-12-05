@@ -1,6 +1,6 @@
 {
   "__metadata": {
-    "version": 10
+    "version": 11
   },
   "entries": {
     "@astrojs/astro2tsx@npm:^0.1.0": {
@@ -348,6 +348,9 @@
         "version": "7.29.9",
         "dependencies": {
           "@babel/types": "^7.29.8"
+        },
+        "bin": {
+          "parser": "bin/babel-parser.js"
         }
       }
     },
@@ -390,7 +393,10 @@
           "@biomejs/cli-linux-x64-musl",
           "@biomejs/cli-win32-arm64",
           "@biomejs/cli-win32-x64"
-        ]
+        ],
+        "bin": {
+          "biome": "bin/biome"
+        }
       }
     },
     "@biomejs/cli-android-arm64@npm:2.6.10": {
@@ -2480,6 +2486,9 @@
         "version": "0.5.0",
         "dependencies": {
           "process-ancestry": "^0.1.0"
+        },
+        "bin": {
+          "am-i-vibing": "dist/cli.mjs"
         }
       }
     },
@@ -2569,7 +2578,10 @@
         ],
         "optionalPeerDependencies": [
           "@astrojs/markdown-remark"
-        ]
+        ],
+        "bin": {
+          "astro": "bin/astro.mjs"
+        }
       }
     },
     "axobject-query@npm:^4.1.0": {
@@ -2649,7 +2661,10 @@
       "checksum": "523097adf1726de928420763369135dfa84281500b37160d37ca1efd097afd25614ccf715750185ee5de02732dfde53631dfaeee54be0f00e67a11005f33d5e2",
       "resolution": {
         "resolution": "cn@npm:0.5.2",
-        "version": "0.5.2"
+        "version": "0.5.2",
+        "bin": {
+          "cn": "bin/cn.mjs"
+        }
       }
     },
     "comma-separated-tokens@npm:^2.0.0": {
@@ -3101,7 +3116,10 @@
       "checksum": "bf6334d716971fa8dfdc6167b7c8b9e3f7d886559bbd28f44f86dbf33e17d9f3712b50b0e9e86956fa5a1c08564bfab5f05bfcfdb192a0284f77b6afae67f4f5",
       "resolution": {
         "resolution": "is-docker@npm:4.0.0",
-        "version": "4.0.0"
+        "version": "4.0.0",
+        "bin": {
+          "is-docker": "cli.js"
+        }
       }
     },
     "is-plain-obj@npm:^4.0.0": {
@@ -3122,7 +3140,10 @@
       "checksum": "cd50cdad3d8a719b2324945f94d67d952ed9ffcc068ea02e43e2a792a297e9b08a747d305d2c7a96b1451d3eb3857a58ceffc82784b0c81ce2bcadf6f80a192f",
       "resolution": {
         "resolution": "jiti@npm:2.7.0",
-        "version": "2.7.0"
+        "version": "2.7.0",
+        "bin": {
+          "jiti": "lib/jiti-cli.mjs"
+        }
       }
     },
     "jsonc-parser@npm:^3.3.1": {
@@ -3130,26 +3151,6 @@
       "resolution": {
         "resolution": "jsonc-parser@npm:3.3.1",
         "version": "3.3.1"
-      }
-    },
-    "latin-1.dev@workspace:^": {
-      "checksum": null,
-      "resolution": {
-        "resolution": "latin-1.dev@workspace:latin-1.dev",
-        "version": "0.0.0",
-        "dependencies": {
-          "@astrojs/sitemap": "3.7.7",
-          "@astrojs/ts-content-mapper": "0.2.0",
-          "@biomejs/biome": "2.6.10",
-          "@tabler/icons-astro": "3.55.0",
-          "@tailwindcss/vite": "4.3.5",
-          "astro": "7.4.14",
-          "cn": "0.5.2",
-          "tailwindcss": "4.3.5",
-          "ts-dedent": "2.3.0",
-          "typescript": "7.1.1-rc",
-          "vite": "8.4.1"
-        }
       }
     },
     "lightningcss@npm:1.33.0, lightningcss@npm:^1.33.0": {
@@ -3503,7 +3504,10 @@
       "checksum": "a621892fd6f0dcbc855eaced073415c3a5928945da937211b1ab7b950d40e7070edd21f99756dcf5a4fbae6bdfb9ad4068cacf38bcf13dce079a1c427efadc30",
       "resolution": {
         "resolution": "nanoid@npm:3.3.20",
-        "version": "3.3.20"
+        "version": "3.3.20",
+        "bin": {
+          "nanoid": "bin/nanoid.cjs"
+        }
       }
     },
     "napi-windows-process-start-time@npm:^0.1.0": {
@@ -3562,6 +3566,9 @@
           "tinyglobby": "^0.2.12",
           "undici": "^8.4.1",
           "which": "^7.0.0"
+        },
+        "bin": {
+          "node-gyp": "bin/node-gyp.js"
         }
       }
     },
@@ -3579,6 +3586,9 @@
         "version": "10.0.1",
         "dependencies": {
           "abbrev": "^5.0.0"
+        },
+        "bin": {
+          "nopt": "bin/nopt.js"
         }
       }
     },
@@ -3831,7 +3841,10 @@
           "@rolldown/binding-wasm32-wasi",
           "@rolldown/binding-win32-arm64-msvc",
           "@rolldown/binding-win32-x64-msvc"
-        ]
+        ],
+        "bin": {
+          "rolldown": "bin/cli.mjs"
+        }
       }
     },
     "satteri@npm:^0.11.6": {
@@ -3882,7 +3895,10 @@
       "checksum": "bb502cc3e9b1bcb2d3614459e10f0410f523ffaf6f3c2cdd7634f71553e45a3e444c8820df9bf53296e7d9c1ea82d0496cab4cc8d26a32924966461b246c35a0",
       "resolution": {
         "resolution": "semver@npm:7.8.5",
-        "version": "7.8.5"
+        "version": "7.8.5",
+        "bin": {
+          "semver": "bin/semver.js"
+        }
       }
     },
     "sharp@npm:^0.35.4": {
@@ -3988,6 +4004,9 @@
           "@types/node": "^22.0.0 || ^24.0.0 || ^26.0.0",
           "@types/sax": "^1.2.1",
           "sax": "^1.4.1"
+        },
+        "bin": {
+          "sitemap": "dist/cli.js"
         }
       }
     },
@@ -4043,6 +4062,9 @@
           "csso": "^5.0.5",
           "picocolors": "^1.1.1",
           "sax": "1.6.1"
+        },
+        "bin": {
+          "svgo": "bin/svgo.js"
         }
       }
     },
@@ -4191,7 +4213,10 @@
           "@typescript/typescript-sunos-x64",
           "@typescript/typescript-win32-arm64",
           "@typescript/typescript-win32-x64"
-        ]
+        ],
+        "bin": {
+          "tsc": "bin/tsc"
+        }
       }
     },
     "typescript@patch:typescript%40npm%3A7.1.1-rc#<builtin>": {
@@ -4244,7 +4269,10 @@
           "@typescript/typescript-sunos-x64",
           "@typescript/typescript-win32-arm64",
           "@typescript/typescript-win32-x64"
-        ]
+        ],
+        "bin": {
+          "tsc": "bin/tsc"
+        }
       }
     },
     "ufo@npm:^1.6.1, ufo@npm:^1.6.3, ufo@npm:^1.6.4": {
@@ -4497,7 +4525,10 @@
           "terser",
           "tsx",
           "yaml"
-        ]
+        ],
+        "bin": {
+          "vite": "bin/vite.js"
+        }
       }
     },
     "vitefu@npm:^1.1.4": {
@@ -4527,6 +4558,9 @@
         "version": "7.0.0",
         "dependencies": {
           "isexe": "^4.0.0"
+        },
+        "bin": {
+          "node-which": "bin/which.js"
         }
       }
     },
@@ -4548,7 +4582,10 @@
       "checksum": "6a6d88e0a160f81331e1c53b43ae60befb707585bb81b01f3690c522200a52654d5bdba712631d5dc5d73ee4aba5f923e1588458b17197eebb9e3e27726a9006",
       "resolution": {
         "resolution": "yaml@npm:2.9.1",
-        "version": "2.9.1"
+        "version": "2.9.1",
+        "bin": {
+          "yaml": "bin.mjs"
+        }
       }
     },
     "yocto-queue@npm:^1.2.1": {
