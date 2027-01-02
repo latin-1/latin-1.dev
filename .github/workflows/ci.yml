@@ -17,7 +17,7 @@ jobs:
       - uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
         with:
           auto-install: true
-      - run: yarn --immutable
-      - run: yarn check
-      - run: yarn typecheck
-      - run: yarn build
+      - run: pnpm install
+      - run: pnpm check
+      - run: pnpm typecheck
+      - run: pnpm build
